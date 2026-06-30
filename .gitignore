@@ -1,0 +1,27 @@
+# ============================================
+# Obsidian Vault - Code Learn
+# ============================================
+
+# Obsidian plugin binaries (re-download on install)
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+
+# Personal workspace layout (machine-specific)
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
+# Session & agent data
+.claude/
+.claudian/
+
+# Trash (deleted notes)
+.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.local
